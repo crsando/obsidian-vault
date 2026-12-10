@@ -1,6 +1,6 @@
 ---
 title: mbp12 Claude Code 与 Magpie 部署分析
- date: 2026-12-10
+date: 2026-12-10
 tags:
   - homelab
   - claude-code
